@@ -1,5 +1,5 @@
 **Version 1.2.0 :**
-- Switch to pac4j : add CAS, OpenID and HTTP support
+- Switch to pac4j 1.4.0 : add CAS, OpenID and HTTP supports
 
 **Version 1.1.0 :**
 - All providers have a CommonProfile
