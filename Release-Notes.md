@@ -1,3 +1,6 @@
+**Version 1.2.1 :**
+- Update to pac4j 1.4.1 : new LinkedIn OAuth 2.0 and Google OpenID providers
+
 **Version 1.2.0 :**
 - Switch to pac4j 1.4.0 : add CAS, OpenID and HTTP supports
 
