@@ -1,5 +1,6 @@
 **Version 1.2.2** :
 - Update to pac4j 1.5.0 : new PayPal OAuth 2.0 support
+- remove myopenid.com support
 
 **Version 1.2.1 :**
 - Update to pac4j 1.4.1 : new LinkedIn OAuth 2.0 and Google OpenID providers
