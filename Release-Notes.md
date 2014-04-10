@@ -1,20 +1,23 @@
-**Version 1.2.2** :
+**Version 1.2.3**:
+- Upgrade to Spring Security 3.2.2
+
+**Version 1.2.2**:
 - Update to pac4j 1.5.0 : new PayPal OAuth 2.0 support
 - remove myopenid.com support
 - add vk.com support
 - add Foursquare support
 - add SAML support
 
-**Version 1.2.1 :**
+**Version 1.2.1**:
 - Update to pac4j 1.4.1 : new LinkedIn OAuth 2.0 and Google OpenID providers
 
-**Version 1.2.0 :**
+**Version 1.2.0**:
 - Switch to pac4j 1.4.0 : add CAS, OpenID and HTTP supports
 
-**Version 1.1.0 :**
+**Version 1.1.0**:
 - All providers have a CommonProfile
 - Multiple providers can be gathered in a ProvidersDefinition and share the same OAuth callback url
 
-**Version 1.0.0 :**
+**Version 1.0.0**:
 - This is the first version of the library
 - Support of DropBox, Facebook, GitHub, Google, LinkedIn, Twitter, Windows Live, WordPress and Yahoo
