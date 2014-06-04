@@ -1,5 +1,6 @@
 **Version 1.2.3**:
 - Upgrade to Spring Security 3.2.2
+- add Bitbucket support
 
 **Version 1.2.2**:
 - Update to pac4j 1.5.0 : new PayPal OAuth 2.0 support
