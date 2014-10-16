@@ -1,3 +1,7 @@
+**Version 1.2.4**:
+- Update to pac4j 1.6.0 (new Google App Engine module, support for Yahoo with OpenID, Support for ORCiD / OAuth)
+- Upgrade to Java 6
+
 **Version 1.2.3**:
 - Upgrade to Spring Security 3.2.2
 - add Bitbucket support
