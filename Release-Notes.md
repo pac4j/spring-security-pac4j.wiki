@@ -1,3 +1,7 @@
+**Version 1.3.0**:
+- credentials can now be erased by the `ProviderManager`
+- Upgrade to Spring Security 4
+
 **Version 1.2.5**:
 - Update to pac4j v1.7
 - OpenID Connect protocol support
