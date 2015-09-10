@@ -1,6 +1,8 @@
 **Version 1.3.0**:
 - Credentials can now be erased by the `ProviderManager`
 - Upgrade to Spring Security 4
+- Upgrade to Java 7
+- Upgrade to Servlet 3.0.1
 
 **Version 1.2.5**:
 - Update to pac4j v1.7
