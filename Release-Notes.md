@@ -3,6 +3,7 @@
 - Upgrade to Spring Security 4
 - Upgrade to Java 7
 - Upgrade to Servlet 3.0.1
+- Callback endpoint is /callback (instead of /j_spring_pac4j_security_check) by default
 
 **Version 1.2.5**:
 - Update to pac4j v1.7
