@@ -1,1 +1,1 @@
-Welcome to the spring-security-oauth-client wiki!
+* [Release notes](https://github.com/pac4j/spring-security-pac4j/wiki/Release-Notes)
