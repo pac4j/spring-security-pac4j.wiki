@@ -1,7 +1,7 @@
 See the [pac4j release notes](https://github.com/pac4j/pac4j/wiki/Versions) as well.
 
 **Version 1.4.0**:
-- Upgrade to pac4j v1.8.1 (Updated OAuth, CAS, SAML, OpenID Connect supports)
+- Upgrade to pac4j v1.8.1 (Updated OAuth, CAS, SAML, OpenID Connect supports + customizable callback urls)
 
 **Version 1.3.0**:
 - Credentials can now be erased by the `ProviderManager`
