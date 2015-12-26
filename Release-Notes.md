@@ -1,5 +1,9 @@
 See the [pac4j release notes](https://github.com/pac4j/pac4j/wiki/Versions) as well.
 
+**Version 1.4.1**:
+- Upgrade to pac4j v1.8.2 (improved JWT support)
+- Use failure handler (instead of success handler) when no credentials are returned by the identity provider
+
 **Version 1.4.0**:
 - Upgrade to pac4j v1.8.1 (Updated OAuth, CAS, SAML, OpenID Connect supports + customizable callback urls)
 
