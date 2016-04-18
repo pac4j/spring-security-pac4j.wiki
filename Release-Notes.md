@@ -4,6 +4,7 @@ See the [pac4j release notes](https://github.com/pac4j/pac4j/wiki/Versions) as w
 - Based on pac4j v1.8.8
 
 **Version 1.4.2**:
+- Based on pac4j v1.8.7
 - Pass a web context to the authentication provider (for the `getUserProfile` method)
 
 **Version 1.4.1**:
