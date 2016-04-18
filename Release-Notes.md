@@ -1,5 +1,11 @@
 See the [pac4j release notes](https://github.com/pac4j/pac4j/wiki/Versions) as well.
 
+**Version 1.4.3**:
+- Based on pac4j v1.8.8
+
+**Version 1.4.2**:
+- Pass a web context to the authentication provider (for the `getUserProfile` method)
+
 **Version 1.4.1**:
 - Upgrade to pac4j v1.8.2 (improved JWT support)
 - Use the current failure handler (instead of the success handler) when no credentials are returned by the identity provider
