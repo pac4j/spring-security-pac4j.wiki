@@ -1,7 +1,7 @@
 See the [pac4j release notes](https://github.com/pac4j/pac4j/wiki/Versions) as well.
 
 **Version 2.0.0**:
-- Based on pac4j v1.9.0
+- Based on pac4j v1.9.1 (Java 8, Spring Security 4.1, Servlet 3.1...)
 - Using all pac4j capabilities: clients, authorizers, matchers, `SecurityFilter`, `CallbackFilter`
 - Multi-profiles support
 
