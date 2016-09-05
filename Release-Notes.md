@@ -1,4 +1,4 @@
-See the [pac4j release notes](https://github.com/pac4j/pac4j/wiki/Versions) as well.
+See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) as well.
 
 **Version 2.0.0**:
 - Based on pac4j v1.9.1 (Java 8, Spring Security 4.1, Servlet 3.1...)
