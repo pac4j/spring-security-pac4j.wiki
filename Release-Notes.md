@@ -1,7 +1,7 @@
 See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) as well.
 
 **Version 2.1.0**:
-- `CallbackFilter` applies on a `callback` url
+- The `CallbackFilter` applies on a `/callback` URL
 
 **Version 2.0.1**:
 - Upgrade to pac4j v1.9.2 (improved CAS, JWT and OpenID Connect supports)
