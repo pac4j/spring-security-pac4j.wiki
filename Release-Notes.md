@@ -1,5 +1,8 @@
 See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) as well.
 
+**Version 2.1.1**:
+- Upgrade to pac4j v1.9.4 (security fix)
+
 **Version 2.1.0**:
 - The `CallbackFilter` applies on a `/callback` URL by default
 - The `Pac4jEntryPoint` can be defined with the `config` and `clientName` parameters to redirect to an identity provider for login
