@@ -1,5 +1,8 @@
 See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) as well.
 
+**Version 2.1.2**:
+- `authentication.name` and `authentication.principal` return relevant values
+
 **Version 2.1.1**:
 - Upgrade to pac4j v1.9.4 (security fix)
 
