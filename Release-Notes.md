@@ -1,5 +1,10 @@
 See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) as well.
 
+**Version 3.0.0**:
+
+- Upgrade to pac4j v2.1.0
+- Use the new `LogoutFilter` to handle both local and identity server logout mechanisms
+
 **Version 2.1.2**:
 - `authentication.name` and `authentication.principal` return relevant values
 
