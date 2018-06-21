@@ -3,6 +3,7 @@ See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) as w
 **Version 3.1.0**:
 
 - Upgrade to Spring (Security) v5
+- Upgrade to pac4j v2.3.1
 
 **Version 3.0.0**:
 
