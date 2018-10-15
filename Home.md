@@ -9,7 +9,7 @@
 ---
 
 * [Apply security](https://github.com/pac4j/spring-security-pac4j/wiki/Apply-security)
-* [Get the user profiles](https://github.com/pac4j/spring-security-pac4j/wiki/Get-the-authenticated-user-profiles)
+* [Get the authenticated user profiles](https://github.com/pac4j/spring-security-pac4j/wiki/Get-the-authenticated-user-profiles)
 
 ---
 
