@@ -14,7 +14,4 @@
 ---
 
 * [Migration guide](https://github.com/pac4j/spring-security-pac4j/wiki/Migration-guide)
-
----
-
 * [Release notes](https://github.com/pac4j/spring-security-pac4j/wiki/Release-Notes)
