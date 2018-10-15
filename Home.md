@@ -9,9 +9,9 @@
 ---
 
 * [Apply security](https://github.com/pac4j/spring-security-pac4j/wiki/Apply-security)
-* [Get the user profiles](https://github.com/pac4j/spring-security-pac4j/wiki/Get-the-user-profiles)
+* [Get the user profiles](https://github.com/pac4j/spring-security-pac4j/wiki/Get-the-authenticated-user-profiles)
 
 ---
 
-* [Migration guide](https://github.com/pac4j/spring-security-pac4j/wiki/Migration-guide)
 * [Release notes](https://github.com/pac4j/spring-security-pac4j/wiki/Release-Notes)
+* [Migration guide](https://github.com/pac4j/spring-security-pac4j/wiki/Migration-guide)
