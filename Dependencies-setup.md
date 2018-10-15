@@ -1,4 +1,4 @@
-You need to add the required dependencies (`spring security pac4j` + `pac4j *` libraries):
+You need to add the required dependencies (`spring security pac4j` + `pac4j-*` libraries):
 
 - the `spring-security-pac4j` library (<em>groupId</em>: **org.pac4j**, *version*: **4.1.0-SNAPSHOT**)
 - the appropriate `pac4j` [submodules](http://www.pac4j.org/docs/clients.html) (<em>groupId</em>: **org.pac4j**, *version*: **3.3.0**): `pac4j-oauth` for OAuth support (Facebook, Twitter...), `pac4j-cas` for CAS support, `pac4j-ldap` for LDAP authentication, etc.
