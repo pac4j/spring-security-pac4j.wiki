@@ -8,4 +8,8 @@
 
 ---
 
+* [Apply security](https://github.com/pac4j/spring-security-pac4j/wiki/Apply-security)
+
+---
+
 * [Release notes](https://github.com/pac4j/spring-security-pac4j/wiki/Release-Notes)
