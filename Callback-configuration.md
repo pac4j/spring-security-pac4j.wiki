@@ -1,4 +1,4 @@
-You need to define the callback endpoint only for indirect clients (`CallbackFilter`).
+You need to define the callback endpoint (`CallbackFilter`) **only for web applications, that is for indirect clients**.
 
 For indirect clients (like Facebook), the user is redirected to an external identity provider for login and then back to the application.
 Thus, a callback endpoint is required in the application. It is managed by the `CallbackFilter` which has the following behaviour:
