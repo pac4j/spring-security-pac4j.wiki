@@ -1,4 +1,4 @@
-## Spring Security logout filter
+## 1) Spring Security logout filter
 
 Like for any Spring Security webapp, you can use the default logout filter (in your Spring context XML file) for application logout:
 
@@ -6,7 +6,7 @@ Like for any Spring Security webapp, you can use the default logout filter (in y
 <security:logout logout-success-url="/" />
 ```
 
-### Pac4j logout filter
+### 2) Pac4j logout filter
 
 But you can also use the *pac4j* `LogoutFilter` which can handle:
  
@@ -114,7 +114,7 @@ public class SecurityConfig {
 }
 ```
 
-### Specific path logout configuration
+#### Specific path logout configuration
 
 You can also apply the `LogoutFilter` only for a specific suffix path using the `setSuffix` method:
 
