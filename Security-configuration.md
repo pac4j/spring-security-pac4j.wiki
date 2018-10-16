@@ -1,4 +1,4 @@
-You need to define the configuration (`Config` + `Client` + `Authorizer`).
+You need to define the authentication mechanisms (`Client`) and authorization checks (`Authorizer`) you want.
 
 The configuration (`org.pac4j.core.config.Config`) contains all the clients and authorizers required by the application to handle security.
 
