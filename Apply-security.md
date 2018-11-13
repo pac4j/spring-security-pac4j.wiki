@@ -1,3 +1,5 @@
+## 1) Using the `SecurityFilter`
+
 You can protect (authentication + authorizations) the urls of your Spring Security application by using the `SecurityFilter` and declaring the filter in the appropriate `security:http` section. It has the following behaviour:
 
 1) If the HTTP request matches the `matchers` configuration (or no `matchers` are defined), the security is applied. Otherwise, the user is automatically granted access.
@@ -94,6 +96,8 @@ http
     .addFilterBefore(new SecurityFilter(config, "Saml2Client"), BasicAuthenticationFilter.class);
 ```
 
+## 2) Using the `Pac4jEntryPoint`
+
 If you use the *pac4j* `AnonymousClient` or no `SecurityFilter` at all, the user transmitted to Spring Security will be anonymous and the entry point will be called for protected URLs.
 So you can use the `Pac4jEntryPoint` with a specific client to start the login process with the corresponding identity provider:
 
@@ -119,4 +123,30 @@ http
 .exceptionHandling().authenticationEntryPoint(new Pac4jEntryPoint(config, "CasClient"))
 .and()
 .addFilterBefore(callbackFilter, BasicAuthenticationFilter.class);
+```
+
+## 3) Check the user roles via the `@RequireAnyRole` and the `@RequireAllRoles` annotations (for Spring Boot/MVC with `spring-webmvc-pac4j`)
+
+First, you must register the annotations and the components:
+
+```java
+@ComponentScan(basePackages = { "org.pac4j.springframework.annotation", "org.pac4j.springframework.component" })
+```
+
+or
+
+```java
+@Import({ComponentConfig.class, AnnotationConfig.class})
+```
+
+Then, for a web application, you can use the annotations in the `ui` package (for "User Interface"): `org.pac4j.springframework.annotation.ui.RequireAnyRole` or `org.pac4j.springframework.annotation.ui.RequireAllRoles`.
+
+Or for a web service, you can use the annotations in the `ws` package (for "Web Service"): `org.pac4j.springframework.annotation.ws.RequireAnyRole` or `org.pac4j.springframework.annotation.ws.RequireAllRoles`:
+
+```java
+@RequestMapping("/facebookadmin/index.html")
+@RequireAnyRole("ROLE_ADMIN")
+public String facebookadmin(final Map<String, Object> map) {
+    return protectedIndex(map);
+}
 ```
