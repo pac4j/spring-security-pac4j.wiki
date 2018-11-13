@@ -29,3 +29,30 @@ List<CommonProfile> profiles = manager.getAll(true);
 ```
 
 Using the `true` value means that the profiles will be retrieved from the web session (web applications) while `false` means that the profiles will be retrieved from the current HTTP request (web services).
+
+
+### 3) Using the automatically built `ProfileManager` (for Spring Boot/MVC with `spring-webmvc-pac4j`)
+
+First, you must register the components:
+
+```java
+@ComponentScan(basePackages = "org.pac4j.springframework.component")
+```
+
+or
+
+```java
+@Import(ComponentConfig.class)
+```
+
+Then, you can inject the `ProfileManager` (and for other needs the `J2EContext`):
+
+```java
+@Autowired
+private ProfileManager profileManager;
+```
+
+and retrieve the user profile(s) using this component:
+
+- `Optional<CommonProfile> getProfile()`
+- `List<CommonProfile>  getProfiles()`.
