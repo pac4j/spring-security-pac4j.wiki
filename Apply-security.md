@@ -1,4 +1,4 @@
-## 1) Using the `SecurityFilter`
+### 1) Using the `SecurityFilter`
 
 You can protect (authentication + authorizations) the urls of your Spring Security application by using the `SecurityFilter` and declaring the filter in the appropriate `security:http` section. It has the following behaviour:
 
@@ -96,7 +96,7 @@ http
     .addFilterBefore(new SecurityFilter(config, "Saml2Client"), BasicAuthenticationFilter.class);
 ```
 
-## 2) Using the `Pac4jEntryPoint`
+### 2) Using the `Pac4jEntryPoint`
 
 If you use the *pac4j* `AnonymousClient` or no `SecurityFilter` at all, the user transmitted to Spring Security will be anonymous and the entry point will be called for protected URLs.
 So you can use the `Pac4jEntryPoint` with a specific client to start the login process with the corresponding identity provider:
