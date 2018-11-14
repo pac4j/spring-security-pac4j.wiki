@@ -1,4 +1,10 @@
+### 3.0 -> 4.0
+
+Version 3.x of pac4j is now required.
+
 ### 2.1 -> 3.0
+
+Version 2.x of pac4j is now required.
 
 You can use the pac4j `LogoutFilter` to handle both local (application) and remote (identity server) logout processes.
 
