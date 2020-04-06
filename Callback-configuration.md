@@ -22,8 +22,9 @@ The following parameters are available:
 
 6) `defaultClient` (optional): it defines the default client to use to finish the login process if none is provided on the URL (not defined by default)
 
-7) `suffix` (optional): it defines on which endpoint the filter applies (`/callback` by default).
+7) `suffix` (optional): it defines on which endpoint the filter applies (`/callback` by default)
 
+8) `applicationContext` (optional): when set, the remaining Spring Security filters (defined along this filter) are retrieved and called.
 
 The callback endpoint must not be protected.
 
