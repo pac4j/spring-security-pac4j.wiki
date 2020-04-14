@@ -3,6 +3,7 @@ See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) as w
 **Version 5.1.0**:
 
 - The `CallbackFilter` may call the Spring Security filters
+- Fix back-channel logout calls
 
 **Version 5.0.0**:
 
