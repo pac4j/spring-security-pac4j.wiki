@@ -5,6 +5,7 @@ See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) as w
 - The `CallbackFilter` may call the Spring Security filters
 - Fix back-channel logout calls
 - Clear the Spring Security context when clearing the pac4j context (`remove` method in the `SpringSecurityProfileManager`)
+- Update to pac4j v4.0.1
 
 **Version 5.0.0**:
 
