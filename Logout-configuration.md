@@ -1,44 +1,18 @@
 ## 1) Spring Security logout filter
 
-Like for any Spring Security webapp, you can use the default logout filter (in your Spring context XML file) for application logout:
+Like for any Spring Security webapp, you can use the default logout filter for application logout:
 
 ```xml
 <security:logout logout-success-url="/" />
 ```
 
-### 2) Pac4j logout filter
+### 2) *pac4j* logout filter
 
-But you can also use the *pac4j* `LogoutFilter` which can handle:
- 
-- the local logout by removing the pac4j profiles from the session (it can be used for the front-channel logout from the identity provider in case of a central logout)
-- the central logout by calling the identity provider logout endpoint.
+But you can also define a logout endpoint using the *pac4j* `LogoutFilter` to handle logout.
 
+**>> Read the [documentation](http://www.pac4j.org/docs/logout-endpoint.html) to understand its behavior and the available options.**
 
-It has the following behaviour:
-
-1) If the `localLogout` property is `true`, the pac4j profiles are removed from the web session (and the web session is destroyed if the `destroySession` property is `true`)
-
-2) A post logout action is computed as the redirection to the `url` request parameter if it matches the `logoutUrlPattern` or to the `defaultUrl` if it is defined or as a blank page otherwise
-
-3) If the `centralLogout` property is `true`, the user is redirected to the identity provider for a central logout and
-then optionally to the post logout redirection URL (if it's supported by the identity provider and if it's an absolute URL).
-If no central logout is defined, the post logout action is performed directly.
-
-
-The following parameters are available:
-
-1) `defaultUrl` (optional): the default logout url if no `url` request parameter is provided or if the `url` does not match the `logoutUrlPattern` (not defined by default)
-
-2) `logoutUrlPattern` (optional): the logout url pattern that the `url` parameter must match (only relative urls are allowed by default)
-
-3) `localLogout` (optional): whether a local logout must be performed (`true` by default)
-
-4) `destroySession` (optional):  whether we must destroy the web session during the local logout (`false` by default)
-
-5) `centralLogout` (optional): whether a central logout must be performed (`false` by default).
-
-
-You can define it in the `securityContext.xml` file:
+You can define it in a Spring context file:
 
 ```xml
 <bean id="pac4jLogoutFilter" class="org.pac4j.springframework.security.web.LogoutFilter">
@@ -129,7 +103,6 @@ You can also apply the `LogoutFilter` only for a specific suffix path using the 
         protected void configure(final HttpSecurity http) {
 
             final CallbackFilter callbackFilter = new CallbackFilter(config);
-            callbackFilter.setMultiProfile(true);
 
             final LogoutFilter logoutFilter = new LogoutFilter(config, "/?defaulturlafterlogout");
             logoutFilter.setDestroySession(true);
@@ -150,3 +123,5 @@ You can also apply the `LogoutFilter` only for a specific suffix path using the 
         }
     }
 ```
+
+The default internal components of the `LogoutFilter` are: `JEESessionStore.INSTANCE`, `JEEHttpActionAdapter.INSTANCE`, `DefaultLogoutLogic.INSTANCE` and `JEEContextFactory.INSTANCE`.
