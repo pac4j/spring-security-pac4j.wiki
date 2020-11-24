@@ -1,41 +1,10 @@
 ### 1) Using the `SecurityFilter`
 
-You can protect (authentication + authorizations) the urls of your Spring Security application by using the `SecurityFilter` and declaring the filter in the appropriate `security:http` section. It has the following behaviour:
+You can protect (authentication + authorization) the URLs of web application/services by using the `SecurityFilter`.
 
-1) If the HTTP request matches the `matchers` configuration (or no `matchers` are defined), the security is applied. Otherwise, the user is automatically granted access.
+**>> Read the [documentation](http://www.pac4j.org/docs/security-filter.html) to understand its behavior and the available options.**
 
-2) First, if the user is not authenticated (no profile) and if some clients have been defined in the `clients` parameter, a login is tried for the direct clients.
-
-3) Then, if the user has a profile, authorizations are checked according to the `authorizers` configuration. If the authorizations are valid, the user is granted access. Otherwise, a 403 error page is displayed.
-
-4) Finally, if the user is still not authenticated (no profile), the user is redirected to the appropriate identity provider if the first defined client is an indirect one in the `clients` configuration. Otherwise, a 401 error page is displayed.
-
-
-The following parameters are available:
-
-1) `config`: the security configuration previously defined
-
-2) `clients` (optional): the list of client names (separated by commas) used for authentication:
-- in all cases, this filter requires the user to be authenticated. Thus, if the `clients` is blank or not defined, the user must have been previously authenticated
-- if the `client_name` request parameter is provided, only this client (if it exists in the `clients`) is selected.
-
-3) `authorizers` (optional): the list of authorizer names (separated by commas) used to check authorizations:
-- if the `authorizers` is blank or not defined, no authorization is checked and only the `csrfCheck` authorizer is applied
-- the following authorizers are available by default (without defining them in the configuration):
-  * `isFullyAuthenticated` to check if the user is authenticated but not remembered, `isRemembered` for a remembered user, `isAnonymous` to ensure the user is not authenticated, `isAuthenticated` to ensure the user is authenticated (not necessary by default unless you use the `AnonymousClient`)
-  * `csrfCheck` to check that the CSRF token has been sent as the `pac4jCsrfToken` header or parameter in a POST request.
-
-4) `matchers` (optional): the list of matcher names (separated by commas) that the request must satisfy to check authentication/authorizations:
-- if the `matchers` is blank or not defined, it is satisfied and the `securityHeaders,csrfToken` matchers are applied
-- the following matchers are available by default (without defining them in the configuration):
-  * `hsts` to use the `StrictTransportSecurityMatcher` authorizer, `nosniff` for `XContentTypeOptionsMatcher`, `noframe` for `XFrameOptionsMatcher`, `xssprotection` for `XSSProtectionMatcher`, `nocache` for `CacheControlMatcher` or `securityHeaders` for the five previous authorizers
-  * `csrfToken` to use the `CsrfTokenGeneratorMatcher` with the `DefaultCsrfTokenGenerator` (it generates a CSRF token and saves it as the `pac4jCsrfToken` request attribute and in the `pac4jCsrfToken` cookie)
-  * `allowAjaxRequests` to allow CORS requests
-  * `get`, `put`, `post`, `delete` to allow the associated HTTP methods.
-
-5) `multiProfile` (optional): it indicates whether multiple authentications (and thus multiple profiles) must be kept at the same time (`false` by default).
-
-You can define it in the `securityContext.xml` file:
+You can define it in a Spring XML context file:
 
 ```xml
 <security:authentication-manager />
@@ -101,7 +70,7 @@ http
     .addFilterBefore(new SecurityFilter(config, "Saml2Client"), BasicAuthenticationFilter.class);
 ```
 
-### 2) Using the `Pac4jEntryPoint`
+### 2) Using the `Pac4jEntryPoint` with a specific client
 
 If you use the *pac4j* `AnonymousClient` or no `SecurityFilter` at all, the user transmitted to Spring Security will be anonymous and the entry point will be called for protected URLs.
 So you can use the `Pac4jEntryPoint` with a specific client to start the login process with the corresponding identity provider:
@@ -130,7 +99,7 @@ http
 .addFilterBefore(callbackFilter, BasicAuthenticationFilter.class);
 ```
 
-## 3) Check the user roles via the `@RequireAnyRole` and the `@RequireAllRoles` annotations (for Spring Boot/MVC with `spring-webmvc-pac4j`)
+## 3) Check the user roles via the `@RequireAnyRole` and the `@RequireAllRoles` annotations: for Spring Boot/MVC apps using the `spring-webmvc-pac4j` library
 
 First, you must register the annotations and the components:
 
@@ -144,9 +113,7 @@ or
 @Import({ComponentConfig.class, AnnotationConfig.class})
 ```
 
-Then, for a web application, you can use the annotations in the `ui` package (for "User Interface"): `org.pac4j.springframework.annotation.ui.RequireAnyRole` or `org.pac4j.springframework.annotation.ui.RequireAllRoles`.
-
-Or for a web service, you can use the annotations in the `ws` package (for "Web Service"): `org.pac4j.springframework.annotation.ws.RequireAnyRole` or `org.pac4j.springframework.annotation.ws.RequireAllRoles`:
+Then, you can use the `org.pac4j.springframework.annotation.RequireAnyRole` or `org.pac4j.springframework.annotation.RequireAllRoles` annotations:
 
 ```java
 @RequestMapping("/facebookadmin/index.html")
