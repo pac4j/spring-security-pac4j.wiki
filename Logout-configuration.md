@@ -88,8 +88,6 @@ public class SecurityConfig {
 }
 ```
 
-#### Specific path logout configuration
-
 You can also apply the `LogoutFilter` only for a specific suffix path using the `setSuffix` method:
 
 ```java
