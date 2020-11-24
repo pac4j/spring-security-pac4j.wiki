@@ -8,30 +8,25 @@ As both implement the same interface: `Pac4jAuthentication` you should use it an
 Authentication auth = SecurityContextHolder.getContext().getAuthentication();
 if (auth != null && auth instanceof Pac4jAuthentication) {
     Pac4jAuthentication token = (Pac4jAuthentication) auth;
-    CommonProfile profile = token.getProfile();
+    UserProfile profile = token.getProfile();
 }
 ```
 
-The retrieved profile is at least a `CommonProfile`, from which you can retrieve the most common attributes that all profiles share. But you can also cast the user profile to the appropriate profile according to the provider used for authentication. For example, after a Facebook authentication:
+### 2) Using the `SpringSecurityProfileManager`
+
+You can get the profile(s) of the authenticated user using the `SpringSecurityProfileManager` (extending the `ProfileManager`).
+
+**>> Read the [documentation](http://www.pac4j.org/docs/profile-manager.html) of the `ProfileManager` component**.
+
+Example:
 
 ```java
-FacebookProfile facebookProfile = (FacebookProfile) commonProfile;
+WebContext context = new JEEContext(request, response);
+SpringSecurityProfileManager manager = new SpringSecurityProfileManager(context);
+Optional<UserProfile> profile = manager.getProfile();
 ```
 
-### 2) Using the `ProfileManager`
-
-You can also use the pac4j components: `ProfileManager` and `J2EContext` to get the profile(s) of the authenticated user.
-
-```java
-WebContext context = new J2EContext(request, response);
-ProfileManager manager = new ProfileManager(context);
-List<CommonProfile> profiles = manager.getAll(true);
-```
-
-Using the `true` value means that the profiles will be retrieved from the web session (web applications) while `false` means that the profiles will be retrieved from the current HTTP request (web services).
-
-
-### 3) Using the automatically built `ProfileManager` (for Spring Boot/MVC with `spring-webmvc-pac4j`)
+### 3) Using the automatically built `ProfileManager` (for Spring Boot/MVC apps using the `spring-webmvc-pac4j` library)
 
 First, you must register the components:
 
@@ -45,14 +40,11 @@ or
 @Import(ComponentConfig.class)
 ```
 
-Then, you can inject the `ProfileManager` (and for other needs the `J2EContext`):
+Then, you can inject the `ProfileManager` (and for other needs the `JEEContext`):
 
 ```java
 @Autowired
 private ProfileManager profileManager;
 ```
 
-and retrieve the user profile(s) using this component:
-
-- `Optional<CommonProfile> getProfile()`
-- `List<CommonProfile>  getProfiles()`.
+and retrieve the user profile(s).
