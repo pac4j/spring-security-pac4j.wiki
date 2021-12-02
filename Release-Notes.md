@@ -1,6 +1,7 @@
 See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) as well.
 
 **Version 6.0.0**:
+**Version 6.0.0**:
 - Update to pac4j v5
 - Update to Java 11
 
