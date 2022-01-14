@@ -1,5 +1,8 @@
 See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) as well.
 
+**Version 6.2.0**:
+- Update to pac4j v5.3
+
 **Version 6.1.0**:
 - Update to pac4j v5.2 (pulls `pac4j-jee`)
 
