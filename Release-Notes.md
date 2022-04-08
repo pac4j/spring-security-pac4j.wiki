@@ -1,7 +1,7 @@
 See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) as well.
 
-**Version 7.0.1**:
-- Upgrade to Spring 5.3.18 (https://spring.io/blog/2022/03/31/spring-framework-rce-early-announcement)
+**Version 7.0.2**:
+- Upgrade to pac4j v5.4.2 and Spring v5.3.18 (https://spring.io/blog/2022/03/31/spring-framework-rce-early-announcement)
 
 **Version 7.0.0**:
 - Update to pac4j v5.4 (pulls `pac4j-javaee`)
