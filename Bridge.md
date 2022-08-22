@@ -9,7 +9,7 @@ In a non-Boot Spring Security webapp, you need to import the bridge configuratio
 ```
 
 
-### 2) Specific usage (`Pac4jEntryPoint`)
+### 2) OPTIONAL specific usage (`Pac4jEntryPoint`)
 
 If you use the *pac4j* `AnonymousClient` or no `SecurityFilter` at all, the user transmitted to Spring Security will be anonymous and the entry point will be called for protected URLs.
 So you can use the `Pac4jEntryPoint` with a specific client to start the login process with the corresponding identity provider:
