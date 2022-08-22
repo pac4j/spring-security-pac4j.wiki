@@ -1,3 +1,9 @@
+### -> 8.x
+
+The JEE filters (`org.pac4j.springframework.security.web.*Filter`) have been removed and the security components of the pac4j security library (for example: [javaee-pac4j](https://github.com/pac4j/jee-pac4j) ands its `org.pac4j.jee.filter.*Filter`) must be used instead.
+
+The callback and logout endpoints must be explicitly defined on specific paths.
+
 ### -> 7.x
 
 The `pac4j-javaee` artifact is pulled instead of the `pac4j-jee` artifact: JEE components are now in the `org.pac4j.jee` package.
