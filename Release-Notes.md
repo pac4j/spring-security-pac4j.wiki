@@ -1,5 +1,8 @@
 See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) as well.
 
+**Version 9.0.0**:
+- Upgrade to JDK 17 and Spring 6
+
 **Version 8.0.0**:
 - `spring-security-pac4j` is now only a bridge which must be used with a pac4j security library (for example: `javaee-pac4j`)
 - Support for Spring Security reactive
