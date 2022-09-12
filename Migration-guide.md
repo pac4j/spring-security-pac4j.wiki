@@ -1,3 +1,7 @@
+### -> 9.x
+
+Spring framework 6 and JDK 17 are now required.
+
 ### -> 8.x
 
 The JEE filters (`org.pac4j.springframework.security.web.*Filter`) have been removed and the security components of the pac4j security library (for example: [javaee-pac4j](https://github.com/pac4j/jee-pac4j) ands its `org.pac4j.jee.filter.*Filter`) must be used instead.
