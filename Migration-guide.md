@@ -1,3 +1,7 @@
+### -> 10.x
+
+Version 6 of pac4j is now required.
+
 ### -> 9.x
 
 Spring framework 6 and JDK 17 are now required.
