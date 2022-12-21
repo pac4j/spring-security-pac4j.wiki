@@ -2,7 +2,6 @@
 
 ---
 
-* [Bridge](https://github.com/pac4j/spring-security-pac4j/wiki/Bridge)
 * [Pac4jEntryPoint](https://github.com/pac4j/spring-security-pac4j/wiki/Pac4jEntryPoint)
 
 ---
