@@ -1,5 +1,10 @@
 See the [pac4j release notes](http://www.pac4j.org/docs/release-notes.html) as well.
 
+**Version 10.1.0**:
+- Support for Spring Security v7 (Spring Boot v4), while remaining compatible with Spring Security v6
+- Fix the synchronization of the Spring Security context with the pac4j profiles: the context is saved directly in the HTTP session and cleared when no profile remains
+- Upgrade to pac4j v6.5.9
+
 **Version 10.0.0**:
 - Update to pac4j v6
 
